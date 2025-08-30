@@ -1,0 +1,116 @@
+[32mINFO    [0m Tests.conftest:conftest.py:76 Setting up WebDriver for test execution
+[32mINFO    [0m Tests.conftest:conftest.py:122 Chrome WebDriver initialized successfully
+[32mINFO    [0m Tests.conftest:conftest.py:135 Browser window maximized
+[32mINFO    [0m Tests.conftest:conftest.py:143 Navigating to SauceDemo application: https://www.saucedemo.com/
+[32mINFO    [0m Tests.conftest:conftest.py:152 Successfully navigated to SauceDemo login page
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:47 Starting Test Case 9: Validate sorting functionality on products page
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:48 ================================================================================
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:55 Step 1: Logging in to access inventory page
+[32mINFO    [0m pages.login_page:login_page.py:227 Attempting login with username: standard_user
+[32mINFO    [0m pages.login_page:login_page.py:122 Successfully entered username: standard_user
+[32mINFO    [0m pages.login_page:login_page.py:159 Successfully entered password
+[32mINFO    [0m pages.login_page:login_page.py:187 Successfully clicked login button
+[32mINFO    [0m pages.login_page:login_page.py:244 Login process completed for user: standard_user
+[32mINFO    [0m pages.inventory_page:base_page.py:139 Element is visible: ('css selector', '.title')
+[32mINFO    [0m pages.inventory_page:base_page.py:139 Element is visible: ('css selector', '.inventory_container')
+[32mINFO    [0m pages.inventory_page:base_page.py:115 Successfully retrieved text from element: ('css selector', '.title')
+[32mINFO    [0m pages.inventory_page:inventory_page.py:100 Inventory page loaded successfully
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:61 ✓ Successfully logged in and reached inventory page
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:64 Step 2: Retrieving available sort options
+[32mINFO    [0m pages.inventory_page:inventory_page.py:527 Found 4 sort options: ['Name (A to Z)', 'Name (Z to A)', 'Price (low to high)', 'Price (high to low)']
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:68 ✓ Found 4 sort options:
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:70   - Name (A to Z) (value: az)
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:70   - Name (Z to A) (value: za)
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:70   - Price (low to high) (value: lohi)
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:70   - Price (high to low) (value: hilo)
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:73 Step 3: Getting initial product list
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:76 ✓ Found 6 products on inventory page
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:79 Step 4: Testing each sorting option
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:112 Testing sort option 1/4: Name (A to Z)
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:113 Description: Sort products by name in ascending order (A to Z)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:788 Starting sort operation: Name (A to Z)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:560 Current sort option: Name (A to Z)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:632 Successfully selected sort option: Name (A to Z)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:756 Sort verification: Products are correctly sorted by name in ascending order
+[32mINFO    [0m pages.inventory_page:inventory_page.py:825 Sort operation completed: Success=True
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:127 ✓ Sort option applied successfully: Name (A to Z)
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:128 ✓ Verification result: Products are correctly sorted by name in ascending order
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:134 Product names in order: ['Sauce Labs Backpack', 'Sauce Labs Bike Light', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Fleece Jacket', 'Sauce Labs Onesie', 'Test.allTheThings() T-Shirt (Red)']
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:145 ✓ Sort test 1 completed successfully
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:146 ------------------------------------------------------------
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:112 Testing sort option 2/4: Name (Z to A)
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:113 Description: Sort products by name in descending order (Z to A)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:788 Starting sort operation: Name (Z to A)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:560 Current sort option: Name (Z to A)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:632 Successfully selected sort option: Name (Z to A)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:756 Sort verification: Products are correctly sorted by name in descending order
+[32mINFO    [0m pages.inventory_page:inventory_page.py:825 Sort operation completed: Success=True
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:127 ✓ Sort option applied successfully: Name (Z to A)
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:128 ✓ Verification result: Products are correctly sorted by name in descending order
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:134 Product names in order: ['Test.allTheThings() T-Shirt (Red)', 'Sauce Labs Onesie', 'Sauce Labs Fleece Jacket', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Bike Light', 'Sauce Labs Backpack']
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:145 ✓ Sort test 2 completed successfully
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:146 ------------------------------------------------------------
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:112 Testing sort option 3/4: Price (low to high)
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:113 Description: Sort products by price in ascending order (low to high)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:788 Starting sort operation: Price (low to high)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:560 Current sort option: Price (low to high)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:632 Successfully selected sort option: Price (low to high)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:756 Sort verification: Products are correctly sorted by price in ascending order
+[32mINFO    [0m pages.inventory_page:inventory_page.py:825 Sort operation completed: Success=True
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:127 ✓ Sort option applied successfully: Price (low to high)
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:128 ✓ Verification result: Products are correctly sorted by price in ascending order
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:137 Products by price: [('Sauce Labs Onesie', '$7.99'), ('Sauce Labs Bike Light', '$9.99'), ('Sauce Labs Bolt T-Shirt', '$15.99'), ('Test.allTheThings() T-Shirt (Red)', '$15.99'), ('Sauce Labs Backpack', '$29.99'), ('Sauce Labs Fleece Jacket', '$49.99')]
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:145 ✓ Sort test 3 completed successfully
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:146 ------------------------------------------------------------
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:112 Testing sort option 4/4: Price (high to low)
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:113 Description: Sort products by price in descending order (high to low)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:788 Starting sort operation: Price (high to low)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:560 Current sort option: Price (high to low)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:632 Successfully selected sort option: Price (high to low)
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:678 Retrieved details for 6 products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:756 Sort verification: Products are correctly sorted by price in descending order
+[32mINFO    [0m pages.inventory_page:inventory_page.py:825 Sort operation completed: Success=True
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:127 ✓ Sort option applied successfully: Price (high to low)
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:128 ✓ Verification result: Products are correctly sorted by price in descending order
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:137 Products by price: [('Sauce Labs Fleece Jacket', '$49.99'), ('Sauce Labs Backpack', '$29.99'), ('Sauce Labs Bolt T-Shirt', '$15.99'), ('Test.allTheThings() T-Shirt (Red)', '$15.99'), ('Sauce Labs Bike Light', '$9.99'), ('Sauce Labs Onesie', '$7.99')]
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:145 ✓ Sort test 4 completed successfully
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:146 ------------------------------------------------------------
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:149 Step 5: Final validation of all sorting tests
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:154 Sorting test summary:
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:155 ✓ Successful sorts: 4/4
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:166 Step 6: Testing default sorting behavior
+[32mINFO    [0m pages.inventory_page:inventory_page.py:560 Current sort option: Price (high to low)
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:168 Current sort option after tests: Price (high to low)
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:171 Step 7: Final comprehensive validation
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:172 TEST CASE 9 - FINAL VALIDATION RESULTS
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:173 SORTING FUNCTIONALITY VALIDATION:
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:174 ✓ All 4 sort options tested successfully
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:175 ✓ Sort dropdown functionality working correctly
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:176 ✓ Product list updates correctly for each sort option
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:177 ✓ Sort order verification passed for all options
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:178 COMPREHENSIVE VALIDATION:
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:179 ✓ Products sorted based on selected criteria
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:180 ✓ Display order reflects expected sort behavior
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:181 ✓ All sorting requirements validated with complete accuracy
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:183 ✓ Test Case 9: Validate sorting functionality completed successfully
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:184 ✓ Products are sorted based on selected criteria
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:185 ✓ Display order reflects expected sort behavior
+[32mINFO    [0m Tests.test_case_9_sorting_functionality:test_case_9_sorting_functionality.py:186 ✓ All sorting requirements validated with complete accuracy
+[32mINFO    [0m Tests.conftest:conftest.py:177 Cleaning up WebDriver resources
+[32mINFO    [0m Tests.conftest:conftest.py:189 WebDriver cleanup completed successfully

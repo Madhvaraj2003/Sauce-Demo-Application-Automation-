@@ -1,0 +1,31 @@
+[32mINFO    [0m Tests.conftest:conftest.py:76 Setting up WebDriver for test execution
+[32mINFO    [0m Tests.conftest:conftest.py:122 Chrome WebDriver initialized successfully
+[32mINFO    [0m Tests.conftest:conftest.py:135 Browser window maximized
+[32mINFO    [0m Tests.conftest:conftest.py:143 Navigating to SauceDemo application: https://www.saucedemo.com/
+[32mINFO    [0m Tests.conftest:conftest.py:152 Successfully navigated to SauceDemo login page
+[32mINFO    [0m Tests.test_case_1_login_users:test_case_1_login_users.py:113 Starting login test for user: problem_user
+[32mINFO    [0m Tests.test_case_1_login_users:test_case_1_login_users.py:124 Attempting login with username: problem_user
+[32mINFO    [0m pages.login_page:login_page.py:227 Attempting login with username: problem_user
+[32mINFO    [0m pages.login_page:login_page.py:122 Successfully entered username: problem_user
+[32mINFO    [0m pages.login_page:login_page.py:159 Successfully entered password
+[32mINFO    [0m pages.login_page:login_page.py:187 Successfully clicked login button
+[32mINFO    [0m pages.login_page:login_page.py:244 Login process completed for user: problem_user
+[32mINFO    [0m Tests.test_case_1_login_users:test_case_1_login_users.py:169 Validating successful login for user: problem_user
+[32mINFO    [0m pages.login_page:base_page.py:142 Element is not visible: ('css selector', "h3[data-test='error']")
+[32mINFO    [0m pages.inventory_page:base_page.py:139 Element is visible: ('css selector', '.title')
+[32mINFO    [0m pages.inventory_page:base_page.py:139 Element is visible: ('css selector', '.inventory_container')
+[32mINFO    [0m pages.inventory_page:base_page.py:115 Successfully retrieved text from element: ('css selector', '.title')
+[32mINFO    [0m pages.inventory_page:inventory_page.py:100 Inventory page loaded successfully
+[32mINFO    [0m pages.inventory_page:base_page.py:139 Element is visible: ('css selector', '.title')
+[32mINFO    [0m pages.inventory_page:base_page.py:139 Element is visible: ('css selector', '.inventory_container')
+[32mINFO    [0m pages.inventory_page:base_page.py:139 Element is visible: ('css selector', '.inventory_list')
+[32mINFO    [0m pages.inventory_page:inventory_page.py:128 Found 6 products on inventory page
+[32mINFO    [0m pages.inventory_page:base_page.py:139 Element is visible: ('css selector', '.shopping_cart_link')
+[32mINFO    [0m pages.inventory_page:base_page.py:139 Element is visible: ('id', 'react-burger-menu-btn')
+[32mINFO    [0m pages.inventory_page:inventory_page.py:491 Inventory page validation results: {'page_title': True, 'inventory_container': True, 'inventory_list': True, 'products_present': True, 'shopping_cart': True, 'menu_button': True}
+[32mINFO    [0m pages.login_page:base_page.py:200 Current URL: https://www.saucedemo.com/inventory.html
+[32mINFO    [0m pages.login_page:login_page.py:326 Login successful - redirected to inventory page
+[32mINFO    [0m Tests.test_case_1_login_users:test_case_1_login_users.py:203 ✓ Successful login and inventory page validation completed for user: problem_user
+[32mINFO    [0m Tests.test_case_1_login_users:test_case_1_login_users.py:208 Login test completed successfully for user: problem_user
+[32mINFO    [0m Tests.conftest:conftest.py:177 Cleaning up WebDriver resources
+[32mINFO    [0m Tests.conftest:conftest.py:189 WebDriver cleanup completed successfully

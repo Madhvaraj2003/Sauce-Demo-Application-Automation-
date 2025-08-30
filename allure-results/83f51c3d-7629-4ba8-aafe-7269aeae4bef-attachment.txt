@@ -1,0 +1,73 @@
+[32mINFO    [0m Tests.conftest:conftest.py:76 Setting up WebDriver for test execution
+[32mINFO    [0m Tests.conftest:conftest.py:122 Chrome WebDriver initialized successfully
+[32mINFO    [0m Tests.conftest:conftest.py:135 Browser window maximized
+[32mINFO    [0m Tests.conftest:conftest.py:143 Navigating to SauceDemo application: https://www.saucedemo.com/
+[32mINFO    [0m Tests.conftest:conftest.py:152 Successfully navigated to SauceDemo login page
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:24 Starting Test Case 5: Random Product Selection and Data Extraction
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:25 ===========================================================================
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:32 Step 1: Logging in with standard user
+[32mINFO    [0m pages.login_page:login_page.py:227 Attempting login with username: standard_user
+[32mINFO    [0m pages.login_page:login_page.py:122 Successfully entered username: standard_user
+[32mINFO    [0m pages.login_page:login_page.py:159 Successfully entered password
+[32mINFO    [0m pages.login_page:login_page.py:187 Successfully clicked login button
+[32mINFO    [0m pages.login_page:login_page.py:244 Login process completed for user: standard_user
+[32mINFO    [0m pages.inventory_page:base_page.py:139 Element is visible: ('css selector', '.title')
+[32mINFO    [0m pages.inventory_page:base_page.py:139 Element is visible: ('css selector', '.inventory_container')
+[32mINFO    [0m pages.inventory_page:base_page.py:115 Successfully retrieved text from element: ('css selector', '.title')
+[32mINFO    [0m pages.inventory_page:inventory_page.py:100 Inventory page loaded successfully
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:38 ✓ Successfully logged in and reached inventory page
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:41 Step 2: Retrieving all available products
+[32mINFO    [0m pages.inventory_page:inventory_page.py:153 Retrieved 6 product names
+[32mINFO    [0m pages.inventory_page:inventory_page.py:852 Retrieved 6 product prices
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:50 ✓ Found 6 products available
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:53 Available products:
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:55   1. Sauce Labs Backpack - $29.99
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:55   2. Sauce Labs Bike Light - $9.99
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:55   3. Sauce Labs Bolt T-Shirt - $15.99
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:55   4. Sauce Labs Fleece Jacket - $49.99
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:55   5. Sauce Labs Onesie - $7.99
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:55   6. Test.allTheThings() T-Shirt (Red) - $15.99
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:58 Step 3: Randomly selecting 4 products
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:77 ✓ Randomly selected 4 products:
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:79   1. Sauce Labs Backpack - $29.99
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:79   2. Sauce Labs Bike Light - $9.99
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:79   3. Sauce Labs Bolt T-Shirt - $15.99
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:79   4. Sauce Labs Fleece Jacket - $49.99
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:82 Step 4: Validating selected product data
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:98 ✓ Validated data for: Sauce Labs Backpack
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:98 ✓ Validated data for: Sauce Labs Bike Light
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:98 ✓ Validated data for: Sauce Labs Bolt T-Shirt
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:98 ✓ Validated data for: Sauce Labs Fleece Jacket
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:101 Step 5: Extracting additional product details
+[33mWARNING [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:111 Could not retrieve description for Sauce Labs Backpack: 'InventoryPage' object has no attribute 'get_product_description_by_name'
+[33mWARNING [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:111 Could not retrieve description for Sauce Labs Bike Light: 'InventoryPage' object has no attribute 'get_product_description_by_name'
+[33mWARNING [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:111 Could not retrieve description for Sauce Labs Bolt T-Shirt: 'InventoryPage' object has no attribute 'get_product_description_by_name'
+[33mWARNING [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:111 Could not retrieve description for Sauce Labs Fleece Jacket: 'InventoryPage' object has no attribute 'get_product_description_by_name'
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:117 Step 6: Final selected product data summary
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:118 ------------------------------------------------------------
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:121 Selected Product 1:
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:122   Name: Sauce Labs Backpack
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:123   Price: $29.99
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:124   Description: Description not available
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:125 ----------------------------------------
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:121 Selected Product 2:
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:122   Name: Sauce Labs Bike Light
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:123   Price: $9.99
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:124   Description: Description not available
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:125 ----------------------------------------
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:121 Selected Product 3:
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:122   Name: Sauce Labs Bolt T-Shirt
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:123   Price: $15.99
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:124   Description: Description not available
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:125 ----------------------------------------
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:121 Selected Product 4:
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:122   Name: Sauce Labs Fleece Jacket
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:123   Price: $49.99
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:124   Description: Description not available
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:125 ----------------------------------------
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:128 Step 7: Final validation of data extraction accuracy
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:140 ✓ Successfully extracted and validated data for 4 randomly selected products
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:141 ✅ Test Case 5: Random Product Selection and Data Extraction - PASSED
+[32mINFO    [0m Tests.test_case_5_random_product_selection:test_case_5_random_product_selection.py:144 ✅ Test completed successfully with 4 products selected
+[32mINFO    [0m Tests.conftest:conftest.py:177 Cleaning up WebDriver resources
+[32mINFO    [0m Tests.conftest:conftest.py:189 WebDriver cleanup completed successfully

@@ -1,0 +1,37 @@
+2025-08-30 12:04:33,901 - Tests.conftest - INFO - Setting up WebDriver for test execution
+2025-08-30 12:04:35,752 - Tests.conftest - INFO - Chrome WebDriver initialized successfully
+2025-08-30 12:04:35,831 - Tests.conftest - INFO - Browser window maximized
+2025-08-30 12:04:35,831 - Tests.conftest - INFO - Navigating to SauceDemo application: https://www.saucedemo.com/
+2025-08-30 12:04:38,389 - Tests.conftest - INFO - Successfully navigated to SauceDemo login page
+2025-08-30 12:04:38,391 - Tests.test_case_2_invalid_credentials - INFO - Starting invalid login test: Both username and password empty
+2025-08-30 12:04:38,391 - Tests.test_case_2_invalid_credentials - INFO - Testing with username: '' and password: '[REDACTED]'
+2025-08-30 12:04:38,401 - Tests.test_case_2_invalid_credentials - INFO - Attempting login with invalid credentials: Both username and password empty
+2025-08-30 12:04:38,401 - pages.login_page - INFO - Attempting login with username: 
+2025-08-30 12:04:38,531 - pages.login_page - INFO - Successfully entered username: 
+2025-08-30 12:04:38,631 - pages.login_page - INFO - Successfully entered password
+2025-08-30 12:04:38,740 - pages.login_page - INFO - Successfully clicked login button
+2025-08-30 12:04:38,767 - pages.login_page - INFO - Element is visible: ('css selector', "h3[data-test='error']")
+2025-08-30 12:04:38,767 - pages.login_page - INFO - Login process completed for user: 
+2025-08-30 12:04:38,768 - Tests.test_case_2_invalid_credentials - INFO - Validating that access is denied for: Both username and password empty
+2025-08-30 12:04:38,772 - pages.login_page - INFO - Current URL: https://www.saucedemo.com/
+2025-08-30 12:04:38,772 - pages.login_page - INFO - Login not successful - still on URL: https://www.saucedemo.com/
+2025-08-30 12:04:38,776 - Tests.test_case_2_invalid_credentials - INFO - Validating error message for: Both username and password empty
+2025-08-30 12:04:38,790 - pages.login_page - INFO - Element is visible: ('css selector', "h3[data-test='error']")
+2025-08-30 12:04:38,821 - pages.login_page - INFO - Error message found: Epic sadface: Username is required
+2025-08-30 12:04:38,821 - Tests.test_case_2_invalid_credentials - INFO - Validating system stability after: Both username and password empty
+2025-08-30 12:04:38,837 - pages.login_page - INFO - Element is visible: ('id', 'user-name')
+2025-08-30 12:04:38,852 - pages.login_page - INFO - Element is visible: ('id', 'password')
+2025-08-30 12:04:38,866 - pages.login_page - INFO - Element is visible: ('id', 'login-button')
+2025-08-30 12:04:38,884 - pages.login_page - INFO - Element is visible: ('css selector', '.login_logo')
+2025-08-30 12:04:38,901 - pages.login_page - INFO - Element is visible: ('css selector', '.login_container')
+2025-08-30 12:04:38,901 - pages.login_page - INFO - Login page elements validation: {'username_input': True, 'password_input': True, 'login_button': True, 'login_logo': True, 'login_container': True}
+2025-08-30 12:04:38,934 - pages.login_page - INFO - Element is visible: ('id', 'user-name')
+2025-08-30 12:04:38,934 - Tests.test_case_2_invalid_credentials - INFO - Validating authorization rules for: Both username and password empty
+2025-08-30 12:04:38,941 - pages.login_page - INFO - Current URL: https://www.saucedemo.com/
+2025-08-30 12:04:38,942 - pages.login_page - INFO - Login not successful - still on URL: https://www.saucedemo.com/
+2025-08-30 12:04:38,967 - pages.login_page - INFO - Element is visible: ('id', 'user-name')
+2025-08-30 12:04:39,000 - pages.login_page - INFO - Element is visible: ('id', 'password')
+2025-08-30 12:04:39,000 - Tests.test_case_2_invalid_credentials - INFO - ✓ Invalid login test completed successfully: Both username and password empty
+2025-08-30 12:04:39,000 - Tests.test_case_2_invalid_credentials - INFO - ✓ Access properly denied and authorization rules enforced
+2025-08-30 12:04:39,006 - Tests.conftest - INFO - Cleaning up WebDriver resources
+2025-08-30 12:04:41,219 - Tests.conftest - INFO - WebDriver cleanup completed successfully

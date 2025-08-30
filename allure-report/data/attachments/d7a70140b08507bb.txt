@@ -1,0 +1,102 @@
+2025-08-30 12:05:30,967 - Tests.conftest - INFO - Setting up WebDriver for test execution
+2025-08-30 12:05:32,904 - Tests.conftest - INFO - Chrome WebDriver initialized successfully
+2025-08-30 12:05:32,970 - Tests.conftest - INFO - Browser window maximized
+2025-08-30 12:05:32,971 - Tests.conftest - INFO - Navigating to SauceDemo application: https://www.saucedemo.com/
+2025-08-30 12:05:35,949 - Tests.conftest - INFO - Successfully navigated to SauceDemo login page
+2025-08-30 12:05:35,950 - Tests.test_case_6_add_products_to_cart - INFO - Starting Test Case 6: Add Selected Products to Cart and Validate
+2025-08-30 12:05:35,951 - Tests.test_case_6_add_products_to_cart - INFO - ===========================================================================
+2025-08-30 12:05:35,951 - pages.cart_page - INFO - CartPage initialized
+2025-08-30 12:05:35,951 - Tests.test_case_6_add_products_to_cart - INFO - Step 1: Logging in with standard user
+2025-08-30 12:05:35,951 - pages.login_page - INFO - Attempting login with username: standard_user
+2025-08-30 12:05:36,143 - pages.login_page - INFO - Successfully entered username: standard_user
+2025-08-30 12:05:36,253 - pages.login_page - INFO - Successfully entered password
+2025-08-30 12:05:36,434 - pages.login_page - INFO - Successfully clicked login button
+2025-08-30 12:05:36,440 - pages.login_page - INFO - Login process completed for user: standard_user
+2025-08-30 12:05:36,464 - pages.inventory_page - INFO - Element is visible: ('css selector', '.title')
+2025-08-30 12:05:36,489 - pages.inventory_page - INFO - Element is visible: ('css selector', '.inventory_container')
+2025-08-30 12:05:36,543 - pages.inventory_page - INFO - Successfully retrieved text from element: ('css selector', '.title')
+2025-08-30 12:05:36,543 - pages.inventory_page - INFO - Inventory page loaded successfully
+2025-08-30 12:05:36,543 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Successfully logged in and reached inventory page
+2025-08-30 12:05:36,544 - Tests.test_case_6_add_products_to_cart - INFO - Step 2: Randomly selecting 4 products to add to cart
+2025-08-30 12:05:36,665 - pages.inventory_page - INFO - Retrieved 6 product names
+2025-08-30 12:05:37,124 - pages.inventory_page - INFO - Retrieved 6 product prices
+2025-08-30 12:05:37,124 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Found 6 products available
+2025-08-30 12:05:37,124 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Randomly selected 4 products to add:
+2025-08-30 12:05:37,124 - Tests.test_case_6_add_products_to_cart - INFO -   1. Sauce Labs Onesie
+2025-08-30 12:05:37,125 - Tests.test_case_6_add_products_to_cart - INFO -   2. Sauce Labs Backpack
+2025-08-30 12:05:37,125 - Tests.test_case_6_add_products_to_cart - INFO -   3. Sauce Labs Bike Light
+2025-08-30 12:05:37,125 - Tests.test_case_6_add_products_to_cart - INFO -   4. Sauce Labs Fleece Jacket
+2025-08-30 12:05:37,125 - Tests.test_case_6_add_products_to_cart - INFO - Step 3: Verifying initial cart state
+2025-08-30 12:05:47,183 - pages.inventory_page - INFO - Element is not visible: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:05:47,183 - pages.inventory_page - INFO - Cart is empty (no badge visible)
+2025-08-30 12:05:47,183 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Initial cart count is 0 as expected
+2025-08-30 12:05:47,183 - Tests.test_case_6_add_products_to_cart - INFO - Step 4: Adding selected products to cart
+2025-08-30 12:05:47,183 - Tests.test_case_6_add_products_to_cart - INFO - Adding product 1/4: Sauce Labs Onesie
+2025-08-30 12:05:47,406 - pages.inventory_page - INFO - Successfully added 'Sauce Labs Onesie' to cart
+2025-08-30 12:05:47,423 - pages.inventory_page - INFO - Element is visible: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:05:47,445 - pages.inventory_page - INFO - Successfully retrieved text from element: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:05:47,445 - pages.inventory_page - INFO - Cart contains 1 items
+2025-08-30 12:05:47,445 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Successfully added Sauce Labs Onesie to cart (Cart count: 1)
+2025-08-30 12:05:47,445 - Tests.test_case_6_add_products_to_cart - INFO - Adding product 2/4: Sauce Labs Backpack
+2025-08-30 12:05:47,582 - pages.inventory_page - INFO - Successfully added 'Sauce Labs Backpack' to cart
+2025-08-30 12:05:47,603 - pages.inventory_page - INFO - Element is visible: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:05:47,625 - pages.inventory_page - INFO - Successfully retrieved text from element: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:05:47,625 - pages.inventory_page - INFO - Cart contains 2 items
+2025-08-30 12:05:47,626 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Successfully added Sauce Labs Backpack to cart (Cart count: 2)
+2025-08-30 12:05:47,626 - Tests.test_case_6_add_products_to_cart - INFO - Adding product 3/4: Sauce Labs Bike Light
+2025-08-30 12:05:47,781 - pages.inventory_page - INFO - Successfully added 'Sauce Labs Bike Light' to cart
+2025-08-30 12:05:47,803 - pages.inventory_page - INFO - Element is visible: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:05:47,828 - pages.inventory_page - INFO - Successfully retrieved text from element: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:05:47,828 - pages.inventory_page - INFO - Cart contains 3 items
+2025-08-30 12:05:47,828 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Successfully added Sauce Labs Bike Light to cart (Cart count: 3)
+2025-08-30 12:05:47,828 - Tests.test_case_6_add_products_to_cart - INFO - Adding product 4/4: Sauce Labs Fleece Jacket
+2025-08-30 12:05:48,003 - pages.inventory_page - INFO - Successfully added 'Sauce Labs Fleece Jacket' to cart
+2025-08-30 12:05:48,019 - pages.inventory_page - INFO - Element is visible: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:05:48,041 - pages.inventory_page - INFO - Successfully retrieved text from element: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:05:48,041 - pages.inventory_page - INFO - Cart contains 4 items
+2025-08-30 12:05:48,042 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Successfully added Sauce Labs Fleece Jacket to cart (Cart count: 4)
+2025-08-30 12:05:48,042 - Tests.test_case_6_add_products_to_cart - INFO - Step 5: Verifying final cart count
+2025-08-30 12:05:48,056 - pages.inventory_page - INFO - Element is visible: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:05:48,077 - pages.inventory_page - INFO - Successfully retrieved text from element: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:05:48,077 - pages.inventory_page - INFO - Cart contains 4 items
+2025-08-30 12:05:48,077 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Final cart count is 4 as expected
+2025-08-30 12:05:48,078 - Tests.test_case_6_add_products_to_cart - INFO - Step 6: Verifying cart icon displays correct count
+2025-08-30 12:05:48,095 - pages.inventory_page - INFO - Cart icon visibility: True
+2025-08-30 12:05:48,108 - pages.inventory_page - INFO - Element is visible: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:05:48,130 - pages.inventory_page - INFO - Successfully retrieved text from element: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:05:48,130 - pages.inventory_page - INFO - Cart contains 4 items
+2025-08-30 12:05:48,130 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Cart icon correctly displays count: 4
+2025-08-30 12:05:48,130 - Tests.test_case_6_add_products_to_cart - INFO - Step 7: Navigating to cart page to verify added products
+2025-08-30 12:05:48,237 - pages.inventory_page - INFO - Successfully navigated to shopping cart
+2025-08-30 12:05:48,260 - pages.cart_page - INFO - Cart page verification: True
+2025-08-30 12:05:48,260 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Successfully navigated to cart page
+2025-08-30 12:05:48,260 - Tests.test_case_6_add_products_to_cart - INFO - Step 8: Verifying products are correctly listed in cart
+2025-08-30 12:05:48,261 - pages.cart_page - INFO - Fetching basic cart product information
+2025-08-30 12:05:48,314 - pages.cart_page - INFO - Cart Item 1: Sauce Labs Onesie - $7.99
+2025-08-30 12:05:48,347 - pages.cart_page - INFO - Cart Item 2: Sauce Labs Backpack - $29.99
+2025-08-30 12:05:48,378 - pages.cart_page - INFO - Cart Item 3: Sauce Labs Bike Light - $9.99
+2025-08-30 12:05:48,411 - pages.cart_page - INFO - Cart Item 4: Sauce Labs Fleece Jacket - $49.99
+2025-08-30 12:05:48,411 - pages.cart_page - INFO - Successfully fetched 4 cart products
+2025-08-30 12:05:48,411 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Cart contains 4 products as expected
+2025-08-30 12:05:48,411 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Confirmed Sauce Labs Onesie is in cart
+2025-08-30 12:05:48,411 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Confirmed Sauce Labs Backpack is in cart
+2025-08-30 12:05:48,411 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Confirmed Sauce Labs Bike Light is in cart
+2025-08-30 12:05:48,411 - Tests.test_case_6_add_products_to_cart - INFO - ✓ Confirmed Sauce Labs Fleece Jacket is in cart
+2025-08-30 12:05:48,412 - Tests.test_case_6_add_products_to_cart - INFO - Step 9: Verifying no unexpected products in cart
+2025-08-30 12:05:48,412 - Tests.test_case_6_add_products_to_cart - INFO - ✓ No unexpected products found in cart
+2025-08-30 12:05:48,412 - Tests.test_case_6_add_products_to_cart - INFO - Step 10: Final cart summary
+2025-08-30 12:05:48,412 - Tests.test_case_6_add_products_to_cart - INFO - --------------------------------------------------
+2025-08-30 12:05:48,412 - Tests.test_case_6_add_products_to_cart - INFO - Total products added: 4
+2025-08-30 12:05:48,412 - Tests.test_case_6_add_products_to_cart - INFO - Cart count displayed: 4
+2025-08-30 12:05:48,412 - Tests.test_case_6_add_products_to_cart - INFO - Products in cart: 4
+2025-08-30 12:05:48,412 - Tests.test_case_6_add_products_to_cart - INFO - Cart contents:
+2025-08-30 12:05:48,412 - Tests.test_case_6_add_products_to_cart - INFO -   1. Sauce Labs Onesie - $7.99
+2025-08-30 12:05:48,412 - Tests.test_case_6_add_products_to_cart - INFO -   2. Sauce Labs Backpack - $29.99
+2025-08-30 12:05:48,412 - Tests.test_case_6_add_products_to_cart - INFO -   3. Sauce Labs Bike Light - $9.99
+2025-08-30 12:05:48,412 - Tests.test_case_6_add_products_to_cart - INFO -   4. Sauce Labs Fleece Jacket - $49.99
+2025-08-30 12:05:48,412 - Tests.test_case_6_add_products_to_cart - INFO - --------------------------------------------------
+2025-08-30 12:05:48,412 - Tests.test_case_6_add_products_to_cart - INFO - ✅ Test Case 6: Add Selected Products to Cart and Validate - PASSED
+2025-08-30 12:05:48,413 - Tests.test_case_6_add_products_to_cart - INFO - All products successfully added to cart and validated
+2025-08-30 12:05:48,413 - Tests.test_case_6_add_products_to_cart - INFO - ✅ Test completed successfully with 4 products added to cart
+2025-08-30 12:05:48,414 - Tests.conftest - INFO - Cleaning up WebDriver resources
+2025-08-30 12:05:50,699 - Tests.conftest - INFO - WebDriver cleanup completed successfully

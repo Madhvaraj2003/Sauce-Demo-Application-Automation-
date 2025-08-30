@@ -1,0 +1,33 @@
+[32mINFO    [0m Tests.conftest:conftest.py:76 Setting up WebDriver for test execution
+[32mINFO    [0m Tests.conftest:conftest.py:122 Chrome WebDriver initialized successfully
+[32mINFO    [0m Tests.conftest:conftest.py:135 Browser window maximized
+[32mINFO    [0m Tests.conftest:conftest.py:143 Navigating to SauceDemo application: https://www.saucedemo.com/
+[32mINFO    [0m Tests.conftest:conftest.py:152 Successfully navigated to SauceDemo login page
+[32mINFO    [0m Tests.test_case_3_logout_functionality:test_case_3_logout_functionality.py:47 Starting Test Case 3: Logout functionality validation
+[32mINFO    [0m Tests.test_case_3_logout_functionality:test_case_3_logout_functionality.py:56 Step 1: Logging in with valid credentials
+[32mINFO    [0m pages.login_page:login_page.py:227 Attempting login with username: standard_user
+[32mINFO    [0m pages.login_page:login_page.py:122 Successfully entered username: standard_user
+[32mINFO    [0m pages.login_page:login_page.py:159 Successfully entered password
+[32mINFO    [0m pages.login_page:login_page.py:187 Successfully clicked login button
+[32mINFO    [0m pages.login_page:login_page.py:244 Login process completed for user: standard_user
+[32mINFO    [0m pages.login_page:base_page.py:200 Current URL: https://www.saucedemo.com/inventory.html
+[32mINFO    [0m pages.login_page:login_page.py:326 Login successful - redirected to inventory page
+[32mINFO    [0m Tests.test_case_3_logout_functionality:test_case_3_logout_functionality.py:66 ✓ Successfully logged in to inventory page
+[32mINFO    [0m Tests.test_case_3_logout_functionality:test_case_3_logout_functionality.py:71 Step 2: Verifying logout button visibility
+[32mINFO    [0m pages.inventory_page:inventory_page.py:271 Successfully opened navigation menu
+[32mINFO    [0m Tests.test_case_3_logout_functionality:test_case_3_logout_functionality.py:76 ✓ Navigation menu opened successfully
+[32mINFO    [0m Tests.test_case_3_logout_functionality:test_case_3_logout_functionality.py:89 ✓ Logout button is visible and accessible
+[32mINFO    [0m Tests.test_case_3_logout_functionality:test_case_3_logout_functionality.py:94 Step 3: Performing logout
+[32mINFO    [0m pages.inventory_page:inventory_page.py:297 Menu already open, logout link found
+[32mINFO    [0m pages.inventory_page:inventory_page.py:313 Successfully logged out
+[32mINFO    [0m Tests.test_case_3_logout_functionality:test_case_3_logout_functionality.py:99 ✓ Logout action completed successfully
+[32mINFO    [0m Tests.test_case_3_logout_functionality:test_case_3_logout_functionality.py:104 Step 4: Verifying redirection to login screen
+[32mINFO    [0m Tests.test_case_3_logout_functionality:test_case_3_logout_functionality.py:115 ✓ Successfully redirected to login screen: https://www.saucedemo.com/
+[32mINFO    [0m pages.login_page:base_page.py:139 Element is visible: ('id', 'user-name')
+[32mINFO    [0m pages.login_page:base_page.py:139 Element is visible: ('id', 'password')
+[32mINFO    [0m pages.login_page:base_page.py:139 Element is visible: ('id', 'login-button')
+[32mINFO    [0m Tests.test_case_3_logout_functionality:test_case_3_logout_functionality.py:127 ✓ All login page elements are visible after logout
+[32mINFO    [0m Tests.test_case_3_logout_functionality:test_case_3_logout_functionality.py:132 ✓ Test Case 3: Logout functionality validation completed successfully
+[32mINFO    [0m Tests.test_case_3_logout_functionality:test_case_3_logout_functionality.py:133 ✓ User was successfully redirected to login screen upon logout
+[32mINFO    [0m Tests.conftest:conftest.py:177 Cleaning up WebDriver resources
+[32mINFO    [0m Tests.conftest:conftest.py:189 WebDriver cleanup completed successfully

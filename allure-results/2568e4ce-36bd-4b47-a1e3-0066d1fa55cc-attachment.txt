@@ -1,0 +1,37 @@
+2025-08-30 12:04:48,763 - Tests.conftest - INFO - Setting up WebDriver for test execution
+2025-08-30 12:04:50,786 - Tests.conftest - INFO - Chrome WebDriver initialized successfully
+2025-08-30 12:04:50,838 - Tests.conftest - INFO - Browser window maximized
+2025-08-30 12:04:50,838 - Tests.conftest - INFO - Navigating to SauceDemo application: https://www.saucedemo.com/
+2025-08-30 12:04:53,356 - Tests.conftest - INFO - Successfully navigated to SauceDemo login page
+2025-08-30 12:04:53,358 - Tests.test_case_2_invalid_credentials - INFO - Starting invalid login test: Valid username with incorrect password
+2025-08-30 12:04:53,358 - Tests.test_case_2_invalid_credentials - INFO - Testing with username: 'standard_user' and password: '[REDACTED]'
+2025-08-30 12:04:53,367 - Tests.test_case_2_invalid_credentials - INFO - Attempting login with invalid credentials: Valid username with incorrect password
+2025-08-30 12:04:53,367 - pages.login_page - INFO - Attempting login with username: standard_user
+2025-08-30 12:04:53,549 - pages.login_page - INFO - Successfully entered username: standard_user
+2025-08-30 12:04:53,678 - pages.login_page - INFO - Successfully entered password
+2025-08-30 12:04:53,786 - pages.login_page - INFO - Successfully clicked login button
+2025-08-30 12:04:53,811 - pages.login_page - INFO - Element is visible: ('css selector', "h3[data-test='error']")
+2025-08-30 12:04:53,812 - pages.login_page - INFO - Login process completed for user: standard_user
+2025-08-30 12:04:53,812 - Tests.test_case_2_invalid_credentials - INFO - Validating that access is denied for: Valid username with incorrect password
+2025-08-30 12:04:53,816 - pages.login_page - INFO - Current URL: https://www.saucedemo.com/
+2025-08-30 12:04:53,816 - pages.login_page - INFO - Login not successful - still on URL: https://www.saucedemo.com/
+2025-08-30 12:04:53,820 - Tests.test_case_2_invalid_credentials - INFO - Validating error message for: Valid username with incorrect password
+2025-08-30 12:04:53,835 - pages.login_page - INFO - Element is visible: ('css selector', "h3[data-test='error']")
+2025-08-30 12:04:53,866 - pages.login_page - INFO - Error message found: Epic sadface: Username and password do not match any user in this service
+2025-08-30 12:04:53,866 - Tests.test_case_2_invalid_credentials - INFO - Validating system stability after: Valid username with incorrect password
+2025-08-30 12:04:53,881 - pages.login_page - INFO - Element is visible: ('id', 'user-name')
+2025-08-30 12:04:53,909 - pages.login_page - INFO - Element is visible: ('id', 'password')
+2025-08-30 12:04:53,944 - pages.login_page - INFO - Element is visible: ('id', 'login-button')
+2025-08-30 12:04:53,978 - pages.login_page - INFO - Element is visible: ('css selector', '.login_logo')
+2025-08-30 12:04:54,005 - pages.login_page - INFO - Element is visible: ('css selector', '.login_container')
+2025-08-30 12:04:54,006 - pages.login_page - INFO - Login page elements validation: {'username_input': True, 'password_input': True, 'login_button': True, 'login_logo': True, 'login_container': True}
+2025-08-30 12:04:54,028 - pages.login_page - INFO - Element is visible: ('id', 'user-name')
+2025-08-30 12:04:54,029 - Tests.test_case_2_invalid_credentials - INFO - Validating authorization rules for: Valid username with incorrect password
+2025-08-30 12:04:54,034 - pages.login_page - INFO - Current URL: https://www.saucedemo.com/
+2025-08-30 12:04:54,034 - pages.login_page - INFO - Login not successful - still on URL: https://www.saucedemo.com/
+2025-08-30 12:04:54,051 - pages.login_page - INFO - Element is visible: ('id', 'user-name')
+2025-08-30 12:04:54,070 - pages.login_page - INFO - Element is visible: ('id', 'password')
+2025-08-30 12:04:54,070 - Tests.test_case_2_invalid_credentials - INFO - ✓ Invalid login test completed successfully: Valid username with incorrect password
+2025-08-30 12:04:54,071 - Tests.test_case_2_invalid_credentials - INFO - ✓ Access properly denied and authorization rules enforced
+2025-08-30 12:04:54,077 - Tests.conftest - INFO - Cleaning up WebDriver resources
+2025-08-30 12:04:56,311 - Tests.conftest - INFO - WebDriver cleanup completed successfully

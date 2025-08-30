@@ -1,0 +1,227 @@
+[32mINFO    [0m Tests.conftest:conftest.py:76 Setting up WebDriver for test execution
+[32mINFO    [0m Tests.conftest:conftest.py:122 Chrome WebDriver initialized successfully
+[32mINFO    [0m Tests.conftest:conftest.py:135 Browser window maximized
+[32mINFO    [0m Tests.conftest:conftest.py:143 Navigating to SauceDemo application: https://www.saucedemo.com/
+[32mINFO    [0m Tests.conftest:conftest.py:152 Successfully navigated to SauceDemo login page
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:56 Starting Test Case 7: Validate Product Details Inside Cart
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:57 ================================================================================
+[32mINFO    [0m pages.cart_page:cart_page.py:61 CartPage initialized
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:67 Step 1: Logging in with valid credentials
+[32mINFO    [0m pages.login_page:login_page.py:227 Attempting login with username: standard_user
+[32mINFO    [0m pages.login_page:login_page.py:122 Successfully entered username: standard_user
+[32mINFO    [0m pages.login_page:login_page.py:159 Successfully entered password
+[32mINFO    [0m pages.login_page:login_page.py:187 Successfully clicked login button
+[32mINFO    [0m pages.login_page:login_page.py:244 Login process completed for user: standard_user
+[32mINFO    [0m pages.login_page:base_page.py:200 Current URL: https://www.saucedemo.com/inventory.html
+[32mINFO    [0m pages.login_page:login_page.py:326 Login successful - redirected to inventory page
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:77 ✓ Successfully logged in to inventory page
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:82 Step 2: Adding specific products to cart for validation
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:117 Initial cart count: 0 (no badge visible)
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:123 Adding product 1/4: Sauce Labs Backpack - $29.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:137 ✓ Clicked 'Add to cart' for Sauce Labs Backpack
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:149 ✓ Cart count updated to 1
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:160 ✓ Product 1/4 added successfully: Sauce Labs Backpack
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:123 Adding product 2/4: Sauce Labs Bike Light - $9.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:137 ✓ Clicked 'Add to cart' for Sauce Labs Bike Light
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:149 ✓ Cart count updated to 2
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:160 ✓ Product 2/4 added successfully: Sauce Labs Bike Light
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:123 Adding product 3/4: Sauce Labs Bolt T-Shirt - $15.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:137 ✓ Clicked 'Add to cart' for Sauce Labs Bolt T-Shirt
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:149 ✓ Cart count updated to 3
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:160 ✓ Product 3/4 added successfully: Sauce Labs Bolt T-Shirt
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:123 Adding product 4/4: Sauce Labs Fleece Jacket - $49.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:137 ✓ Clicked 'Add to cart' for Sauce Labs Fleece Jacket
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:149 ✓ Cart count updated to 4
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:160 ✓ Product 4/4 added successfully: Sauce Labs Fleece Jacket
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:172 ✓ Final cart icon shows correct count: 4
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:177 Step 3: Navigating to cart page for detailed validation
+[32mINFO    [0m pages.cart_page:cart_page.py:75 Navigating to cart page
+[32mINFO    [0m pages.cart_page:cart_page.py:93 Successfully navigated to cart page
+[32mINFO    [0m pages.cart_page:cart_page.py:119 Cart page verification: True
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:185 ✓ Successfully navigated to cart page
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:190 Step 4: Fetching basic cart product details
+[32mINFO    [0m pages.cart_page:cart_page.py:140 Cart contains 4 items
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:199 ✓ Cart contains 4 items as expected
+[32mINFO    [0m pages.cart_page:cart_page.py:172 Fetching basic cart product information
+[32mINFO    [0m pages.cart_page:cart_page.py:196 Cart Item 1: Sauce Labs Backpack - $29.99
+[32mINFO    [0m pages.cart_page:cart_page.py:196 Cart Item 2: Sauce Labs Bike Light - $9.99
+[32mINFO    [0m pages.cart_page:cart_page.py:196 Cart Item 3: Sauce Labs Bolt T-Shirt - $15.99
+[32mINFO    [0m pages.cart_page:cart_page.py:196 Cart Item 4: Sauce Labs Fleece Jacket - $49.99
+[32mINFO    [0m pages.cart_page:cart_page.py:202 Successfully fetched 4 cart products
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:207 ✓ Successfully fetched basic data for 4 cart products
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:210 Basic Cart Products:
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:212   Cart Item 1: Sauce Labs Backpack - $29.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:212   Cart Item 2: Sauce Labs Bike Light - $9.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:212   Cart Item 3: Sauce Labs Bolt T-Shirt - $15.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:212   Cart Item 4: Sauce Labs Fleece Jacket - $49.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:217 Step 5: Fetching detailed cart product information
+[32mINFO    [0m pages.cart_page:cart_page.py:217 Fetching detailed cart product information
+[32mINFO    [0m pages.cart_page:cart_page.py:268 Detailed Cart Item 1:
+[32mINFO    [0m pages.cart_page:cart_page.py:269   - Name: Sauce Labs Backpack
+[32mINFO    [0m pages.cart_page:cart_page.py:270   - Description: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.
+[32mINFO    [0m pages.cart_page:cart_page.py:271   - Price: $29.99
+[32mINFO    [0m pages.cart_page:cart_page.py:272   - Quantity: 1
+[32mINFO    [0m pages.cart_page:cart_page.py:273   - Remove Button ID: remove-sauce-labs-backpack
+[32mINFO    [0m pages.cart_page:cart_page.py:268 Detailed Cart Item 2:
+[32mINFO    [0m pages.cart_page:cart_page.py:269   - Name: Sauce Labs Bike Light
+[32mINFO    [0m pages.cart_page:cart_page.py:270   - Description: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.
+[32mINFO    [0m pages.cart_page:cart_page.py:271   - Price: $9.99
+[32mINFO    [0m pages.cart_page:cart_page.py:272   - Quantity: 1
+[32mINFO    [0m pages.cart_page:cart_page.py:273   - Remove Button ID: remove-sauce-labs-bike-light
+[32mINFO    [0m pages.cart_page:cart_page.py:268 Detailed Cart Item 3:
+[32mINFO    [0m pages.cart_page:cart_page.py:269   - Name: Sauce Labs Bolt T-Shirt
+[32mINFO    [0m pages.cart_page:cart_page.py:270   - Description: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.
+[32mINFO    [0m pages.cart_page:cart_page.py:271   - Price: $15.99
+[32mINFO    [0m pages.cart_page:cart_page.py:272   - Quantity: 1
+[32mINFO    [0m pages.cart_page:cart_page.py:273   - Remove Button ID: remove-sauce-labs-bolt-t-shirt
+[32mINFO    [0m pages.cart_page:cart_page.py:268 Detailed Cart Item 4:
+[32mINFO    [0m pages.cart_page:cart_page.py:269   - Name: Sauce Labs Fleece Jacket
+[32mINFO    [0m pages.cart_page:cart_page.py:270   - Description: It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.
+[32mINFO    [0m pages.cart_page:cart_page.py:271   - Price: $49.99
+[32mINFO    [0m pages.cart_page:cart_page.py:272   - Quantity: 1
+[32mINFO    [0m pages.cart_page:cart_page.py:273   - Remove Button ID: remove-sauce-labs-fleece-jacket
+[32mINFO    [0m pages.cart_page:cart_page.py:279 Successfully fetched detailed information for 4 cart products
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:225 ✓ Successfully fetched detailed data for 4 cart products
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:228 ============================================================
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:229 DETAILED CART PRODUCTS INFORMATION
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:230 ============================================================
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:233 Cart Item 1:
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:234   - Name: Sauce Labs Backpack
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:235   - Description: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:236   - Price: $29.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:237   - Quantity: 1
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:238   - Remove Button ID: remove-sauce-labs-backpack
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:239 ----------------------------------------
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:233 Cart Item 2:
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:234   - Name: Sauce Labs Bike Light
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:235   - Description: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:236   - Price: $9.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:237   - Quantity: 1
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:238   - Remove Button ID: remove-sauce-labs-bike-light
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:239 ----------------------------------------
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:233 Cart Item 3:
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:234   - Name: Sauce Labs Bolt T-Shirt
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:235   - Description: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:236   - Price: $15.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:237   - Quantity: 1
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:238   - Remove Button ID: remove-sauce-labs-bolt-t-shirt
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:239 ----------------------------------------
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:233 Cart Item 4:
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:234   - Name: Sauce Labs Fleece Jacket
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:235   - Description: It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:236   - Price: $49.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:237   - Quantity: 1
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:238   - Remove Button ID: remove-sauce-labs-fleece-jacket
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:239 ----------------------------------------
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:241 ============================================================
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:246 Step 6: Validating cart items match added products
+[32mINFO    [0m pages.cart_page:cart_page.py:301 Starting cart item details validation
+[32mINFO    [0m pages.cart_page:cart_page.py:217 Fetching detailed cart product information
+[32mINFO    [0m pages.cart_page:cart_page.py:268 Detailed Cart Item 1:
+[32mINFO    [0m pages.cart_page:cart_page.py:269   - Name: Sauce Labs Backpack
+[32mINFO    [0m pages.cart_page:cart_page.py:270   - Description: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.
+[32mINFO    [0m pages.cart_page:cart_page.py:271   - Price: $29.99
+[32mINFO    [0m pages.cart_page:cart_page.py:272   - Quantity: 1
+[32mINFO    [0m pages.cart_page:cart_page.py:273   - Remove Button ID: remove-sauce-labs-backpack
+[32mINFO    [0m pages.cart_page:cart_page.py:268 Detailed Cart Item 2:
+[32mINFO    [0m pages.cart_page:cart_page.py:269   - Name: Sauce Labs Bike Light
+[32mINFO    [0m pages.cart_page:cart_page.py:270   - Description: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.
+[32mINFO    [0m pages.cart_page:cart_page.py:271   - Price: $9.99
+[32mINFO    [0m pages.cart_page:cart_page.py:272   - Quantity: 1
+[32mINFO    [0m pages.cart_page:cart_page.py:273   - Remove Button ID: remove-sauce-labs-bike-light
+[32mINFO    [0m pages.cart_page:cart_page.py:268 Detailed Cart Item 3:
+[32mINFO    [0m pages.cart_page:cart_page.py:269   - Name: Sauce Labs Bolt T-Shirt
+[32mINFO    [0m pages.cart_page:cart_page.py:270   - Description: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.
+[32mINFO    [0m pages.cart_page:cart_page.py:271   - Price: $15.99
+[32mINFO    [0m pages.cart_page:cart_page.py:272   - Quantity: 1
+[32mINFO    [0m pages.cart_page:cart_page.py:273   - Remove Button ID: remove-sauce-labs-bolt-t-shirt
+[32mINFO    [0m pages.cart_page:cart_page.py:268 Detailed Cart Item 4:
+[32mINFO    [0m pages.cart_page:cart_page.py:269   - Name: Sauce Labs Fleece Jacket
+[32mINFO    [0m pages.cart_page:cart_page.py:270   - Description: It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.
+[32mINFO    [0m pages.cart_page:cart_page.py:271   - Price: $49.99
+[32mINFO    [0m pages.cart_page:cart_page.py:272   - Quantity: 1
+[32mINFO    [0m pages.cart_page:cart_page.py:273   - Remove Button ID: remove-sauce-labs-fleece-jacket
+[32mINFO    [0m pages.cart_page:cart_page.py:279 Successfully fetched detailed information for 4 cart products
+[32mINFO    [0m pages.cart_page:cart_page.py:376 ✓ Cart item details validation PASSED
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:270 ✓ Cart item count validation passed
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:271 ✓ No missing items in cart
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:272 ✓ No extra items in cart
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:280 ✓ Item validation passed: Sauce Labs Backpack - $29.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:280 ✓ Item validation passed: Sauce Labs Bike Light - $9.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:280 ✓ Item validation passed: Sauce Labs Bolt T-Shirt - $15.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:280 ✓ Item validation passed: Sauce Labs Fleece Jacket - $49.99
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:285 Step 7: Validating specific product details accuracy
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:325 ✓ Detailed validation passed for: Sauce Labs Backpack
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:326   - Name: Sauce Labs Backpack ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:327   - Price: $29.99 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:328   - Quantity: 1 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:329   - Description: Present ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:330   - Remove Button: remove-sauce-labs-backpack ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:325 ✓ Detailed validation passed for: Sauce Labs Bike Light
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:326   - Name: Sauce Labs Bike Light ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:327   - Price: $9.99 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:328   - Quantity: 1 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:329   - Description: Present ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:330   - Remove Button: remove-sauce-labs-bike-light ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:325 ✓ Detailed validation passed for: Sauce Labs Bolt T-Shirt
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:326   - Name: Sauce Labs Bolt T-Shirt ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:327   - Price: $15.99 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:328   - Quantity: 1 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:329   - Description: Present ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:330   - Remove Button: remove-sauce-labs-bolt-t-shirt ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:325 ✓ Detailed validation passed for: Sauce Labs Fleece Jacket
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:326   - Name: Sauce Labs Fleece Jacket ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:327   - Price: $49.99 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:328   - Quantity: 1 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:329   - Description: Present ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:330   - Remove Button: remove-sauce-labs-fleece-jacket ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:335 Step 8: Final validation and comprehensive logging
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:337 ================================================================================
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:338 TEST CASE 7 - FINAL VALIDATION RESULTS
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:339 ================================================================================
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:341 CART NAVIGATION:
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:342 ✓ Successfully navigated to cart page
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:343 ✓ Cart page verification passed
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:345 CART CONTENT VALIDATION:
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:346 ✓ Cart contains 4 items (Expected: 4)
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:347 ✓ All added products present in cart
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:348 ✓ No missing products
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:349 ✓ No extra products
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:351 PRODUCT DETAILS VALIDATION:
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:353 ✓ Product 1: Sauce Labs Backpack
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:354   - Name Match: Sauce Labs Backpack ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:355   - Price Match: $29.99 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:356   - Description: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection. ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:357   - Quantity: 1 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:358   - Remove Button: Available ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:353 ✓ Product 2: Sauce Labs Bike Light
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:354   - Name Match: Sauce Labs Bike Light ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:355   - Price Match: $9.99 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:356   - Description: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included. ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:357   - Quantity: 1 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:358   - Remove Button: Available ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:353 ✓ Product 3: Sauce Labs Bolt T-Shirt
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:354   - Name Match: Sauce Labs Bolt T-Shirt ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:355   - Price Match: $15.99 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:356   - Description: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt. ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:357   - Quantity: 1 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:358   - Remove Button: Available ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:353 ✓ Product 4: Sauce Labs Fleece Jacket
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:354   - Name Match: Sauce Labs Fleece Jacket ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:355   - Price Match: $49.99 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:356   - Description: It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office. ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:357   - Quantity: 1 ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:358   - Remove Button: Available ✓
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:360 COMPREHENSIVE VALIDATION:
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:361 ✓ Cart items match exactly what was added
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:362 ✓ Product names are accurate
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:363 ✓ Product prices are correct
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:364 ✓ Product descriptions are present
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:365 ✓ Product quantities are correct
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:366 ✓ Remove buttons are functional
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:368 ================================================================================
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:370 ✓ Test Case 7: Validate product details inside cart completed successfully
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:371 ✓ Cart items and their respective details match what was added
+[32mINFO    [0m Tests.test_case_7_cart_validation:test_case_7_cart_validation.py:372 ✓ All product details validated with complete accuracy
+[32mINFO    [0m Tests.conftest:conftest.py:177 Cleaning up WebDriver resources
+[32mINFO    [0m Tests.conftest:conftest.py:189 WebDriver cleanup completed successfully

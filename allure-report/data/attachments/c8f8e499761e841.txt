@@ -1,0 +1,116 @@
+2025-08-30 12:06:29,475 - Tests.conftest - INFO - Setting up WebDriver for test execution
+2025-08-30 12:06:31,337 - Tests.conftest - INFO - Chrome WebDriver initialized successfully
+2025-08-30 12:06:31,383 - Tests.conftest - INFO - Browser window maximized
+2025-08-30 12:06:31,383 - Tests.conftest - INFO - Navigating to SauceDemo application: https://www.saucedemo.com/
+2025-08-30 12:06:33,941 - Tests.conftest - INFO - Successfully navigated to SauceDemo login page
+2025-08-30 12:06:33,942 - Tests.test_case_9_sorting_functionality - INFO - Starting Test Case 9: Validate sorting functionality on products page
+2025-08-30 12:06:33,943 - Tests.test_case_9_sorting_functionality - INFO - ================================================================================
+2025-08-30 12:06:33,943 - Tests.test_case_9_sorting_functionality - INFO - Step 1: Logging in to access inventory page
+2025-08-30 12:06:33,943 - pages.login_page - INFO - Attempting login with username: standard_user
+2025-08-30 12:06:34,120 - pages.login_page - INFO - Successfully entered username: standard_user
+2025-08-30 12:06:34,236 - pages.login_page - INFO - Successfully entered password
+2025-08-30 12:06:34,421 - pages.login_page - INFO - Successfully clicked login button
+2025-08-30 12:06:34,426 - pages.login_page - INFO - Login process completed for user: standard_user
+2025-08-30 12:06:34,454 - pages.inventory_page - INFO - Element is visible: ('css selector', '.title')
+2025-08-30 12:06:34,478 - pages.inventory_page - INFO - Element is visible: ('css selector', '.inventory_container')
+2025-08-30 12:06:34,523 - pages.inventory_page - INFO - Successfully retrieved text from element: ('css selector', '.title')
+2025-08-30 12:06:34,523 - pages.inventory_page - INFO - Inventory page loaded successfully
+2025-08-30 12:06:34,523 - Tests.test_case_9_sorting_functionality - INFO - ✓ Successfully logged in and reached inventory page
+2025-08-30 12:06:34,524 - Tests.test_case_9_sorting_functionality - INFO - Step 2: Retrieving available sort options
+2025-08-30 12:06:34,614 - pages.inventory_page - INFO - Found 4 sort options: ['Name (A to Z)', 'Name (Z to A)', 'Price (low to high)', 'Price (high to low)']
+2025-08-30 12:06:34,614 - Tests.test_case_9_sorting_functionality - INFO - ✓ Found 4 sort options:
+2025-08-30 12:06:34,614 - Tests.test_case_9_sorting_functionality - INFO -   - Name (A to Z) (value: az)
+2025-08-30 12:06:34,614 - Tests.test_case_9_sorting_functionality - INFO -   - Name (Z to A) (value: za)
+2025-08-30 12:06:34,614 - Tests.test_case_9_sorting_functionality - INFO -   - Price (low to high) (value: lohi)
+2025-08-30 12:06:34,614 - Tests.test_case_9_sorting_functionality - INFO -   - Price (high to low) (value: hilo)
+2025-08-30 12:06:34,614 - Tests.test_case_9_sorting_functionality - INFO - Step 3: Getting initial product list
+2025-08-30 12:06:35,013 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:35,013 - Tests.test_case_9_sorting_functionality - INFO - ✓ Found 6 products on inventory page
+2025-08-30 12:06:35,013 - Tests.test_case_9_sorting_functionality - INFO - Step 4: Testing each sorting option
+2025-08-30 12:06:35,013 - Tests.test_case_9_sorting_functionality - INFO - Testing sort option 1/4: Name (A to Z)
+2025-08-30 12:06:35,013 - Tests.test_case_9_sorting_functionality - INFO - Description: Sort products by name in ascending order (A to Z)
+2025-08-30 12:06:35,013 - pages.inventory_page - INFO - Starting sort operation: Name (A to Z)
+2025-08-30 12:06:35,415 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:35,523 - pages.inventory_page - INFO - Current sort option: Name (A to Z)
+2025-08-30 12:06:35,523 - pages.inventory_page - INFO - Successfully selected sort option: Name (A to Z)
+2025-08-30 12:06:36,367 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:36,761 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:37,270 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:37,271 - pages.inventory_page - INFO - Sort verification: Products are correctly sorted by name in ascending order
+2025-08-30 12:06:37,271 - pages.inventory_page - INFO - Sort operation completed: Success=True
+2025-08-30 12:06:37,271 - Tests.test_case_9_sorting_functionality - INFO - ✓ Sort option applied successfully: Name (A to Z)
+2025-08-30 12:06:37,271 - Tests.test_case_9_sorting_functionality - INFO - ✓ Verification result: Products are correctly sorted by name in ascending order
+2025-08-30 12:06:37,271 - Tests.test_case_9_sorting_functionality - INFO - Product names in order: ['Sauce Labs Backpack', 'Sauce Labs Bike Light', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Fleece Jacket', 'Sauce Labs Onesie', 'Test.allTheThings() T-Shirt (Red)']
+2025-08-30 12:06:37,271 - Tests.test_case_9_sorting_functionality - INFO - ✓ Sort test 1 completed successfully
+2025-08-30 12:06:37,271 - Tests.test_case_9_sorting_functionality - INFO - ------------------------------------------------------------
+2025-08-30 12:06:37,271 - Tests.test_case_9_sorting_functionality - INFO - Testing sort option 2/4: Name (Z to A)
+2025-08-30 12:06:37,271 - Tests.test_case_9_sorting_functionality - INFO - Description: Sort products by name in descending order (Z to A)
+2025-08-30 12:06:37,271 - pages.inventory_page - INFO - Starting sort operation: Name (Z to A)
+2025-08-30 12:06:37,801 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:38,009 - pages.inventory_page - INFO - Current sort option: Name (Z to A)
+2025-08-30 12:06:38,009 - pages.inventory_page - INFO - Successfully selected sort option: Name (Z to A)
+2025-08-30 12:06:38,420 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:38,826 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:39,216 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:39,216 - pages.inventory_page - INFO - Sort verification: Products are correctly sorted by name in descending order
+2025-08-30 12:06:39,216 - pages.inventory_page - INFO - Sort operation completed: Success=True
+2025-08-30 12:06:39,216 - Tests.test_case_9_sorting_functionality - INFO - ✓ Sort option applied successfully: Name (Z to A)
+2025-08-30 12:06:39,216 - Tests.test_case_9_sorting_functionality - INFO - ✓ Verification result: Products are correctly sorted by name in descending order
+2025-08-30 12:06:39,216 - Tests.test_case_9_sorting_functionality - INFO - Product names in order: ['Test.allTheThings() T-Shirt (Red)', 'Sauce Labs Onesie', 'Sauce Labs Fleece Jacket', 'Sauce Labs Bolt T-Shirt', 'Sauce Labs Bike Light', 'Sauce Labs Backpack']
+2025-08-30 12:06:39,216 - Tests.test_case_9_sorting_functionality - INFO - ✓ Sort test 2 completed successfully
+2025-08-30 12:06:39,217 - Tests.test_case_9_sorting_functionality - INFO - ------------------------------------------------------------
+2025-08-30 12:06:39,217 - Tests.test_case_9_sorting_functionality - INFO - Testing sort option 3/4: Price (low to high)
+2025-08-30 12:06:39,217 - Tests.test_case_9_sorting_functionality - INFO - Description: Sort products by price in ascending order (low to high)
+2025-08-30 12:06:39,217 - pages.inventory_page - INFO - Starting sort operation: Price (low to high)
+2025-08-30 12:06:39,604 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:39,750 - pages.inventory_page - INFO - Current sort option: Price (low to high)
+2025-08-30 12:06:39,750 - pages.inventory_page - INFO - Successfully selected sort option: Price (low to high)
+2025-08-30 12:06:40,139 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:40,531 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:41,021 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:41,021 - pages.inventory_page - INFO - Sort verification: Products are correctly sorted by price in ascending order
+2025-08-30 12:06:41,022 - pages.inventory_page - INFO - Sort operation completed: Success=True
+2025-08-30 12:06:41,022 - Tests.test_case_9_sorting_functionality - INFO - ✓ Sort option applied successfully: Price (low to high)
+2025-08-30 12:06:41,022 - Tests.test_case_9_sorting_functionality - INFO - ✓ Verification result: Products are correctly sorted by price in ascending order
+2025-08-30 12:06:41,022 - Tests.test_case_9_sorting_functionality - INFO - Products by price: [('Sauce Labs Onesie', '$7.99'), ('Sauce Labs Bike Light', '$9.99'), ('Sauce Labs Bolt T-Shirt', '$15.99'), ('Test.allTheThings() T-Shirt (Red)', '$15.99'), ('Sauce Labs Backpack', '$29.99'), ('Sauce Labs Fleece Jacket', '$49.99')]
+2025-08-30 12:06:41,022 - Tests.test_case_9_sorting_functionality - INFO - ✓ Sort test 3 completed successfully
+2025-08-30 12:06:41,022 - Tests.test_case_9_sorting_functionality - INFO - ------------------------------------------------------------
+2025-08-30 12:06:41,022 - Tests.test_case_9_sorting_functionality - INFO - Testing sort option 4/4: Price (high to low)
+2025-08-30 12:06:41,022 - Tests.test_case_9_sorting_functionality - INFO - Description: Sort products by price in descending order (high to low)
+2025-08-30 12:06:41,023 - pages.inventory_page - INFO - Starting sort operation: Price (high to low)
+2025-08-30 12:06:41,653 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:41,854 - pages.inventory_page - INFO - Current sort option: Price (high to low)
+2025-08-30 12:06:41,854 - pages.inventory_page - INFO - Successfully selected sort option: Price (high to low)
+2025-08-30 12:06:42,468 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:43,307 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:43,871 - pages.inventory_page - INFO - Retrieved details for 6 products
+2025-08-30 12:06:43,872 - pages.inventory_page - INFO - Sort verification: Products are correctly sorted by price in descending order
+2025-08-30 12:06:43,872 - pages.inventory_page - INFO - Sort operation completed: Success=True
+2025-08-30 12:06:43,872 - Tests.test_case_9_sorting_functionality - INFO - ✓ Sort option applied successfully: Price (high to low)
+2025-08-30 12:06:43,872 - Tests.test_case_9_sorting_functionality - INFO - ✓ Verification result: Products are correctly sorted by price in descending order
+2025-08-30 12:06:43,872 - Tests.test_case_9_sorting_functionality - INFO - Products by price: [('Sauce Labs Fleece Jacket', '$49.99'), ('Sauce Labs Backpack', '$29.99'), ('Sauce Labs Bolt T-Shirt', '$15.99'), ('Test.allTheThings() T-Shirt (Red)', '$15.99'), ('Sauce Labs Bike Light', '$9.99'), ('Sauce Labs Onesie', '$7.99')]
+2025-08-30 12:06:43,872 - Tests.test_case_9_sorting_functionality - INFO - ✓ Sort test 4 completed successfully
+2025-08-30 12:06:43,873 - Tests.test_case_9_sorting_functionality - INFO - ------------------------------------------------------------
+2025-08-30 12:06:43,873 - Tests.test_case_9_sorting_functionality - INFO - Step 5: Final validation of all sorting tests
+2025-08-30 12:06:43,873 - Tests.test_case_9_sorting_functionality - INFO - Sorting test summary:
+2025-08-30 12:06:43,873 - Tests.test_case_9_sorting_functionality - INFO - ✓ Successful sorts: 4/4
+2025-08-30 12:06:43,873 - Tests.test_case_9_sorting_functionality - INFO - Step 6: Testing default sorting behavior
+2025-08-30 12:06:43,989 - pages.inventory_page - INFO - Current sort option: Price (high to low)
+2025-08-30 12:06:43,989 - Tests.test_case_9_sorting_functionality - INFO - Current sort option after tests: Price (high to low)
+2025-08-30 12:06:43,990 - Tests.test_case_9_sorting_functionality - INFO - Step 7: Final comprehensive validation
+2025-08-30 12:06:43,990 - Tests.test_case_9_sorting_functionality - INFO - TEST CASE 9 - FINAL VALIDATION RESULTS
+2025-08-30 12:06:43,990 - Tests.test_case_9_sorting_functionality - INFO - SORTING FUNCTIONALITY VALIDATION:
+2025-08-30 12:06:43,990 - Tests.test_case_9_sorting_functionality - INFO - ✓ All 4 sort options tested successfully
+2025-08-30 12:06:43,991 - Tests.test_case_9_sorting_functionality - INFO - ✓ Sort dropdown functionality working correctly
+2025-08-30 12:06:43,991 - Tests.test_case_9_sorting_functionality - INFO - ✓ Product list updates correctly for each sort option
+2025-08-30 12:06:43,991 - Tests.test_case_9_sorting_functionality - INFO - ✓ Sort order verification passed for all options
+2025-08-30 12:06:43,991 - Tests.test_case_9_sorting_functionality - INFO - COMPREHENSIVE VALIDATION:
+2025-08-30 12:06:43,991 - Tests.test_case_9_sorting_functionality - INFO - ✓ Products sorted based on selected criteria
+2025-08-30 12:06:43,992 - Tests.test_case_9_sorting_functionality - INFO - ✓ Display order reflects expected sort behavior
+2025-08-30 12:06:43,992 - Tests.test_case_9_sorting_functionality - INFO - ✓ All sorting requirements validated with complete accuracy
+2025-08-30 12:06:43,992 - Tests.test_case_9_sorting_functionality - INFO - ✓ Test Case 9: Validate sorting functionality completed successfully
+2025-08-30 12:06:43,993 - Tests.test_case_9_sorting_functionality - INFO - ✓ Products are sorted based on selected criteria
+2025-08-30 12:06:43,993 - Tests.test_case_9_sorting_functionality - INFO - ✓ Display order reflects expected sort behavior
+2025-08-30 12:06:43,993 - Tests.test_case_9_sorting_functionality - INFO - ✓ All sorting requirements validated with complete accuracy
+2025-08-30 12:06:43,996 - Tests.conftest - INFO - Cleaning up WebDriver resources
+2025-08-30 12:06:46,316 - Tests.conftest - INFO - WebDriver cleanup completed successfully

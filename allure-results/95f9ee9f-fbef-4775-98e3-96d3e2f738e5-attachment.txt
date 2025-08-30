@@ -1,0 +1,31 @@
+2025-08-30 12:03:45,256 - Tests.conftest - INFO - Setting up WebDriver for test execution
+2025-08-30 12:03:47,826 - Tests.conftest - INFO - Chrome WebDriver initialized successfully
+2025-08-30 12:03:47,931 - Tests.conftest - INFO - Browser window maximized
+2025-08-30 12:03:47,931 - Tests.conftest - INFO - Navigating to SauceDemo application: https://www.saucedemo.com/
+2025-08-30 12:03:50,597 - Tests.conftest - INFO - Successfully navigated to SauceDemo login page
+2025-08-30 12:03:50,599 - Tests.test_case_1_login_users - INFO - Starting login test for user: performance_glitch_user
+2025-08-30 12:03:50,605 - Tests.test_case_1_login_users - INFO - Attempting login with username: performance_glitch_user
+2025-08-30 12:03:50,605 - pages.login_page - INFO - Attempting login with username: performance_glitch_user
+2025-08-30 12:03:50,814 - pages.login_page - INFO - Successfully entered username: performance_glitch_user
+2025-08-30 12:03:50,931 - pages.login_page - INFO - Successfully entered password
+2025-08-30 12:03:56,102 - pages.login_page - INFO - Successfully clicked login button
+2025-08-30 12:03:56,107 - pages.login_page - INFO - Login process completed for user: performance_glitch_user
+2025-08-30 12:03:56,107 - Tests.test_case_1_login_users - INFO - Validating successful login for user: performance_glitch_user
+2025-08-30 12:04:06,158 - pages.login_page - INFO - Element is not visible: ('css selector', "h3[data-test='error']")
+2025-08-30 12:04:06,182 - pages.inventory_page - INFO - Element is visible: ('css selector', '.title')
+2025-08-30 12:04:06,201 - pages.inventory_page - INFO - Element is visible: ('css selector', '.inventory_container')
+2025-08-30 12:04:06,227 - pages.inventory_page - INFO - Successfully retrieved text from element: ('css selector', '.title')
+2025-08-30 12:04:06,228 - pages.inventory_page - INFO - Inventory page loaded successfully
+2025-08-30 12:04:06,241 - pages.inventory_page - INFO - Element is visible: ('css selector', '.title')
+2025-08-30 12:04:06,262 - pages.inventory_page - INFO - Element is visible: ('css selector', '.inventory_container')
+2025-08-30 12:04:06,279 - pages.inventory_page - INFO - Element is visible: ('css selector', '.inventory_list')
+2025-08-30 12:04:06,297 - pages.inventory_page - INFO - Found 6 products on inventory page
+2025-08-30 12:04:06,314 - pages.inventory_page - INFO - Element is visible: ('css selector', '.shopping_cart_link')
+2025-08-30 12:04:06,331 - pages.inventory_page - INFO - Element is visible: ('id', 'react-burger-menu-btn')
+2025-08-30 12:04:06,331 - pages.inventory_page - INFO - Inventory page validation results: {'page_title': True, 'inventory_container': True, 'inventory_list': True, 'products_present': True, 'shopping_cart': True, 'menu_button': True}
+2025-08-30 12:04:06,335 - pages.login_page - INFO - Current URL: https://www.saucedemo.com/inventory.html
+2025-08-30 12:04:06,335 - pages.login_page - INFO - Login successful - redirected to inventory page
+2025-08-30 12:04:06,335 - Tests.test_case_1_login_users - INFO - ✓ Successful login and inventory page validation completed for user: performance_glitch_user
+2025-08-30 12:04:06,336 - Tests.test_case_1_login_users - INFO - Login test completed successfully for user: performance_glitch_user
+2025-08-30 12:04:06,345 - Tests.conftest - INFO - Cleaning up WebDriver resources
+2025-08-30 12:04:08,621 - Tests.conftest - INFO - WebDriver cleanup completed successfully

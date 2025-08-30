@@ -1,0 +1,142 @@
+2025-08-30 12:01:57,139 - Tests.conftest - INFO - Setting up WebDriver for test execution
+2025-08-30 12:01:59,167 - Tests.conftest - INFO - Chrome WebDriver initialized successfully
+2025-08-30 12:01:59,245 - Tests.conftest - INFO - Browser window maximized
+2025-08-30 12:01:59,245 - Tests.conftest - INFO - Navigating to SauceDemo application: https://www.saucedemo.com/
+2025-08-30 12:02:01,814 - Tests.conftest - INFO - Successfully navigated to SauceDemo login page
+2025-08-30 12:02:01,819 - Tests.test_case_10_reset_app_state - INFO - Starting Test Case 10: Validate 'Reset App State' functionality
+2025-08-30 12:02:01,820 - Tests.test_case_10_reset_app_state - INFO - ================================================================================
+2025-08-30 12:02:01,820 - pages.cart_page - INFO - CartPage initialized
+2025-08-30 12:02:01,820 - Tests.test_case_10_reset_app_state - INFO - Step 1: Logging in to access the application
+2025-08-30 12:02:01,820 - pages.login_page - INFO - Attempting login with username: standard_user
+2025-08-30 12:02:01,999 - pages.login_page - INFO - Successfully entered username: standard_user
+2025-08-30 12:02:02,115 - pages.login_page - INFO - Successfully entered password
+2025-08-30 12:02:02,299 - pages.login_page - INFO - Successfully clicked login button
+2025-08-30 12:02:02,306 - pages.login_page - INFO - Login process completed for user: standard_user
+2025-08-30 12:02:02,339 - pages.inventory_page - INFO - Element is visible: ('css selector', '.title')
+2025-08-30 12:02:02,364 - pages.inventory_page - INFO - Element is visible: ('css selector', '.inventory_container')
+2025-08-30 12:02:02,406 - pages.inventory_page - INFO - Successfully retrieved text from element: ('css selector', '.title')
+2025-08-30 12:02:02,406 - pages.inventory_page - INFO - Inventory page loaded successfully
+2025-08-30 12:02:02,407 - Tests.test_case_10_reset_app_state - INFO - ✓ Successfully logged in and reached inventory page
+2025-08-30 12:02:02,407 - Tests.test_case_10_reset_app_state - INFO - Step 2: Recording initial app state
+2025-08-30 12:02:12,429 - pages.inventory_page - INFO - Element is not visible: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:02:12,429 - pages.inventory_page - INFO - Cart is empty (no badge visible)
+2025-08-30 12:02:22,524 - pages.inventory_page - INFO - Current sort option: Name (A to Z)
+2025-08-30 12:02:22,543 - pages.inventory_page - INFO - Current app state: {'cart_count': 0, 'products_in_cart': [], 'current_url': 'https://www.saucedemo.com/inventory.html', 'page_title': 'Swag Labs', 'sort_option': 'Name (A to Z)', 'menu_open': False}
+2025-08-30 12:02:22,544 - Tests.test_case_10_reset_app_state - INFO - Initial app state: Cart count=0, Products in cart=[]
+2025-08-30 12:02:22,544 - Tests.test_case_10_reset_app_state - INFO - ✓ Initial app state is clean as expected
+2025-08-30 12:02:22,544 - Tests.test_case_10_reset_app_state - INFO - Step 3: Adding multiple products to cart
+2025-08-30 12:02:22,653 - pages.inventory_page - INFO - Retrieved 6 product names
+2025-08-30 12:02:22,653 - Tests.test_case_10_reset_app_state - INFO - Adding product 1/3
+2025-08-30 12:02:22,722 - Tests.test_case_10_reset_app_state - INFO - ✓ Successfully added product 1
+2025-08-30 12:02:22,722 - Tests.test_case_10_reset_app_state - INFO - Adding product 2/3
+2025-08-30 12:02:22,787 - Tests.test_case_10_reset_app_state - INFO - ✓ Successfully added product 2
+2025-08-30 12:02:22,787 - Tests.test_case_10_reset_app_state - INFO - Adding product 3/3
+2025-08-30 12:02:22,854 - Tests.test_case_10_reset_app_state - INFO - ✓ Successfully added product 3
+2025-08-30 12:02:22,870 - pages.inventory_page - INFO - Element is visible: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:02:22,892 - pages.inventory_page - INFO - Successfully retrieved text from element: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:02:22,892 - pages.inventory_page - INFO - Cart contains 3 items
+2025-08-30 12:02:22,892 - Tests.test_case_10_reset_app_state - INFO - ✓ Successfully added 3 products to cart
+2025-08-30 12:02:22,892 - Tests.test_case_10_reset_app_state - INFO - Step 4: Navigating site and changing app state
+2025-08-30 12:02:22,892 - Tests.test_case_10_reset_app_state - INFO - Navigating to cart page
+2025-08-30 12:02:23,001 - pages.inventory_page - INFO - Successfully navigated to shopping cart
+2025-08-30 12:02:23,025 - pages.cart_page - INFO - Cart page verification: True
+2025-08-30 12:02:23,025 - pages.cart_page - INFO - Fetching basic cart product information
+2025-08-30 12:02:23,084 - pages.cart_page - INFO - Cart Item 1: Sauce Labs Backpack - $29.99
+2025-08-30 12:02:23,116 - pages.cart_page - INFO - Cart Item 2: Sauce Labs Bolt T-Shirt - $15.99
+2025-08-30 12:02:23,147 - pages.cart_page - INFO - Cart Item 3: Sauce Labs Onesie - $7.99
+2025-08-30 12:02:23,147 - pages.cart_page - INFO - Successfully fetched 3 cart products
+2025-08-30 12:02:23,147 - Tests.test_case_10_reset_app_state - INFO - ✓ Cart page shows 3 products as expected
+2025-08-30 12:02:23,147 - Tests.test_case_10_reset_app_state - INFO - Navigating back to inventory page
+2025-08-30 12:02:23,147 - pages.cart_page - INFO - Clicking continue shopping button
+2025-08-30 12:02:23,265 - pages.cart_page - INFO - Successfully returned to inventory page
+2025-08-30 12:02:23,280 - pages.inventory_page - INFO - Element is visible: ('css selector', '.title')
+2025-08-30 12:02:23,294 - pages.inventory_page - INFO - Element is visible: ('css selector', '.inventory_container')
+2025-08-30 12:02:23,315 - pages.inventory_page - INFO - Successfully retrieved text from element: ('css selector', '.title')
+2025-08-30 12:02:23,315 - pages.inventory_page - INFO - Inventory page loaded successfully
+2025-08-30 12:02:23,315 - Tests.test_case_10_reset_app_state - INFO - ✓ Successfully navigated back to inventory page
+2025-08-30 12:02:23,315 - Tests.test_case_10_reset_app_state - INFO - Changing sort option to modify app state
+2025-08-30 12:02:23,469 - pages.inventory_page - INFO - Current sort option: Price (low to high)
+2025-08-30 12:02:23,469 - pages.inventory_page - INFO - Successfully selected sort option: Price (low to high)
+2025-08-30 12:02:23,469 - Tests.test_case_10_reset_app_state - INFO - ✓ Successfully changed sort option
+2025-08-30 12:02:23,469 - Tests.test_case_10_reset_app_state - INFO - Step 5: Recording app state before reset
+2025-08-30 12:02:23,482 - pages.inventory_page - INFO - Element is visible: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:02:23,504 - pages.inventory_page - INFO - Successfully retrieved text from element: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:02:23,504 - pages.inventory_page - INFO - Cart contains 3 items
+2025-08-30 12:02:23,620 - pages.inventory_page - INFO - Current sort option: Price (low to high)
+2025-08-30 12:02:23,634 - pages.inventory_page - INFO - Current app state: {'cart_count': 3, 'products_in_cart': ['Sauce Labs Onesie', 'Sauce Labs Bolt T Shirt', 'Sauce Labs Backpack'], 'current_url': 'https://www.saucedemo.com/inventory.html', 'page_title': 'Swag Labs', 'sort_option': 'Price (low to high)', 'menu_open': False}
+2025-08-30 12:02:23,634 - Tests.test_case_10_reset_app_state - INFO - State before reset:
+2025-08-30 12:02:23,635 - Tests.test_case_10_reset_app_state - INFO -   - Cart count: 3
+2025-08-30 12:02:23,635 - Tests.test_case_10_reset_app_state - INFO -   - Products in cart: ['Sauce Labs Onesie', 'Sauce Labs Bolt T Shirt', 'Sauce Labs Backpack']
+2025-08-30 12:02:23,635 - Tests.test_case_10_reset_app_state - INFO -   - Sort option: Price (low to high)
+2025-08-30 12:02:23,635 - Tests.test_case_10_reset_app_state - INFO -   - Current URL: https://www.saucedemo.com/inventory.html
+2025-08-30 12:02:23,635 - Tests.test_case_10_reset_app_state - INFO - ✓ Confirmed app state has been modified (cart has items)
+2025-08-30 12:02:23,635 - Tests.test_case_10_reset_app_state - INFO - Step 6: Performing Reset App State operation
+2025-08-30 12:02:23,635 - Tests.test_case_10_reset_app_state - INFO - Opening menu to access Reset App State option
+2025-08-30 12:02:24,245 - pages.inventory_page - INFO - Successfully opened navigation menu
+2025-08-30 12:02:24,245 - Tests.test_case_10_reset_app_state - INFO - ✓ Successfully opened navigation menu
+2025-08-30 12:02:24,245 - Tests.test_case_10_reset_app_state - INFO - Clicking 'Reset App State' option
+2025-08-30 12:02:24,273 - pages.inventory_page - INFO - Menu already open, reset app state link found
+2025-08-30 12:02:24,341 - pages.inventory_page - INFO - Successfully reset app state
+2025-08-30 12:02:24,341 - Tests.test_case_10_reset_app_state - INFO - ✓ Successfully executed Reset App State
+2025-08-30 12:02:24,958 - pages.inventory_page - INFO - Successfully closed navigation menu
+2025-08-30 12:02:24,958 - Tests.test_case_10_reset_app_state - INFO - ✓ Successfully closed navigation menu
+2025-08-30 12:02:24,958 - Tests.test_case_10_reset_app_state - INFO - Step 7: Verifying app state after reset
+2025-08-30 12:02:34,982 - pages.inventory_page - INFO - Element is not visible: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:02:34,982 - pages.inventory_page - INFO - Cart is empty (no badge visible)
+2025-08-30 12:02:35,101 - pages.inventory_page - INFO - Current sort option: Price (low to high)
+2025-08-30 12:02:35,113 - pages.inventory_page - INFO - Current app state: {'cart_count': 0, 'products_in_cart': ['Sauce Labs Onesie', 'Sauce Labs Bolt T Shirt', 'Sauce Labs Backpack'], 'current_url': 'https://www.saucedemo.com/inventory.html', 'page_title': 'Swag Labs', 'sort_option': 'Price (low to high)', 'menu_open': False}
+2025-08-30 12:02:35,114 - Tests.test_case_10_reset_app_state - INFO - State after reset:
+2025-08-30 12:02:35,114 - Tests.test_case_10_reset_app_state - INFO -   - Cart count: 0
+2025-08-30 12:02:35,114 - Tests.test_case_10_reset_app_state - INFO -   - Products in cart: ['Sauce Labs Onesie', 'Sauce Labs Bolt T Shirt', 'Sauce Labs Backpack']
+2025-08-30 12:02:35,114 - Tests.test_case_10_reset_app_state - INFO -   - Sort option: Price (low to high)
+2025-08-30 12:02:35,114 - Tests.test_case_10_reset_app_state - INFO -   - Current URL: https://www.saucedemo.com/inventory.html
+2025-08-30 12:02:35,114 - Tests.test_case_10_reset_app_state - INFO - Step 8: Validating reset functionality
+2025-08-30 12:02:35,114 - Tests.test_case_10_reset_app_state - INFO - ✓ Cart successfully cleared after reset (cart count = 0)
+2025-08-30 12:02:35,114 - Tests.test_case_10_reset_app_state - INFO - Note: Cart count is 0 (reset successful), UI state may show: ['Sauce Labs Onesie', 'Sauce Labs Bolt T Shirt', 'Sauce Labs Backpack']
+2025-08-30 12:02:35,127 - pages.inventory_page - INFO - Element is visible: ('css selector', '.title')
+2025-08-30 12:02:35,141 - pages.inventory_page - INFO - Element is visible: ('css selector', '.inventory_container')
+2025-08-30 12:02:35,161 - pages.inventory_page - INFO - Successfully retrieved text from element: ('css selector', '.title')
+2025-08-30 12:02:35,161 - pages.inventory_page - INFO - Inventory page loaded successfully
+2025-08-30 12:02:35,161 - Tests.test_case_10_reset_app_state - INFO - ✓ Still on inventory page after reset
+2025-08-30 12:02:35,220 - Tests.test_case_10_reset_app_state - INFO - After reset - Remove buttons visible: 3, Add buttons visible: 3
+2025-08-30 12:02:35,220 - Tests.test_case_10_reset_app_state - INFO - Note: 3 remove buttons still visible, but cart count is 0 (reset successful)
+2025-08-30 12:02:35,220 - Tests.test_case_10_reset_app_state - INFO - ✓ 6 product interaction buttons available after reset
+2025-08-30 12:02:35,220 - Tests.test_case_10_reset_app_state - INFO - Step 9: Verifying cart page is also cleared
+2025-08-30 12:02:35,302 - pages.inventory_page - INFO - Successfully navigated to shopping cart
+2025-08-30 12:02:35,323 - pages.cart_page - INFO - Cart page verification: True
+2025-08-30 12:02:45,335 - pages.cart_page - INFO - Cart contains 0 items
+2025-08-30 12:02:45,335 - Tests.test_case_10_reset_app_state - INFO - ✓ Cart page is empty after reset
+2025-08-30 12:02:55,350 - Tests.test_case_10_reset_app_state - INFO - ✓ No cart items found in cart page after reset
+2025-08-30 12:02:55,350 - Tests.test_case_10_reset_app_state - INFO - Step 10: Final comprehensive validation
+2025-08-30 12:02:55,350 - pages.cart_page - INFO - Clicking continue shopping button
+2025-08-30 12:02:55,466 - pages.cart_page - INFO - Successfully returned to inventory page
+2025-08-30 12:03:05,522 - pages.inventory_page - INFO - Element is not visible: ('css selector', '.shopping_cart_badge')
+2025-08-30 12:03:05,522 - pages.inventory_page - INFO - Cart is empty (no badge visible)
+2025-08-30 12:03:15,643 - pages.inventory_page - INFO - Current sort option: Name (A to Z)
+2025-08-30 12:03:15,659 - pages.inventory_page - INFO - Current app state: {'cart_count': 0, 'products_in_cart': [], 'current_url': 'https://www.saucedemo.com/inventory.html', 'page_title': 'Swag Labs', 'sort_option': 'Name (A to Z)', 'menu_open': False}
+2025-08-30 12:03:15,674 - pages.inventory_page - INFO - Element is visible: ('css selector', '.title')
+2025-08-30 12:03:15,689 - pages.inventory_page - INFO - Element is visible: ('css selector', '.inventory_container')
+2025-08-30 12:03:15,710 - pages.inventory_page - INFO - Successfully retrieved text from element: ('css selector', '.title')
+2025-08-30 12:03:15,710 - pages.inventory_page - INFO - Inventory page loaded successfully
+2025-08-30 12:03:25,747 - Tests.test_case_10_reset_app_state - INFO - FINAL VALIDATION RESULTS:
+2025-08-30 12:03:25,747 - Tests.test_case_10_reset_app_state - INFO -   cart_cleared: ✓ PASS
+2025-08-30 12:03:25,747 - Tests.test_case_10_reset_app_state - INFO -   no_products_in_cart: ✓ PASS
+2025-08-30 12:03:25,747 - Tests.test_case_10_reset_app_state - INFO -   on_inventory_page: ✓ PASS
+2025-08-30 12:03:25,748 - Tests.test_case_10_reset_app_state - INFO -   add_buttons_visible: ✓ PASS
+2025-08-30 12:03:25,748 - Tests.test_case_10_reset_app_state - INFO -   no_remove_buttons: ✓ PASS
+2025-08-30 12:03:25,748 - Tests.test_case_10_reset_app_state - INFO - TEST CASE 10 - FINAL VALIDATION RESULTS
+2025-08-30 12:03:25,748 - Tests.test_case_10_reset_app_state - INFO - RESET APP STATE FUNCTIONALITY VALIDATION:
+2025-08-30 12:03:25,748 - Tests.test_case_10_reset_app_state - INFO - ✓ Cart items successfully cleared
+2025-08-30 12:03:25,748 - Tests.test_case_10_reset_app_state - INFO - ✓ App returned to default state
+2025-08-30 12:03:25,748 - Tests.test_case_10_reset_app_state - INFO - ✓ No selections retained after reset
+2025-08-30 12:03:25,749 - Tests.test_case_10_reset_app_state - INFO - ✓ All products show 'Add to cart' buttons
+2025-08-30 12:03:25,749 - Tests.test_case_10_reset_app_state - INFO - ✓ Cart page is empty after reset
+2025-08-30 12:03:25,749 - Tests.test_case_10_reset_app_state - INFO - COMPREHENSIVE VALIDATION:
+2025-08-30 12:03:25,749 - Tests.test_case_10_reset_app_state - INFO - ✓ Reset App State functionality working correctly
+2025-08-30 12:03:25,749 - Tests.test_case_10_reset_app_state - INFO - ✓ All cart items cleared as expected
+2025-08-30 12:03:25,749 - Tests.test_case_10_reset_app_state - INFO - ✓ App state returned to default with no retained selections
+2025-08-30 12:03:25,750 - Tests.test_case_10_reset_app_state - INFO - ✓ Test Case 10: Reset App State functionality completed successfully
+2025-08-30 12:03:25,750 - Tests.test_case_10_reset_app_state - INFO - ✓ All cart items cleared and app returned to default state
+2025-08-30 12:03:25,750 - Tests.test_case_10_reset_app_state - INFO - ✓ No selections retained after reset operation
+2025-08-30 12:03:25,752 - Tests.conftest - INFO - Cleaning up WebDriver resources
+2025-08-30 12:03:28,042 - Tests.conftest - INFO - WebDriver cleanup completed successfully
